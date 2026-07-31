@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <center><head><b>NGP STUDENT PORTAL</b></head></center>
+    <body>
+        <center>
+            <h1>MEMBER PORTAL</h1>
+            <hr width="70%">
+        </center>
+        <h2>Member Registration Form</h2>
+        <form action="/register" method=['POST']>
+            <label>Your name</label><br>
+            <input type="text"placeholder="Enter your name="><br><br>
+            <label>Email</label><br>
+            <input type="email"placeholder="Enter your email"><br><br>
+            <label>Contact</label><br>
+            <input type="text"placeholder="Enter your contact number"><br><br>
+            <label>Date</label><br>
+            <input type="date"><br><br>
+            <label>Department</label>
+            <select>
+                <option>Select Department</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>CSBS</option>
+                <option>MECH</option>
+                <option>CSE-CS</option>
+            </select><br><br>
+            <label>Gender</label>
+            <input type="radio"name="Gender">Male
+            <input type="radio"name="Gender">Female<br><br>
+            <label>Skills</label>
+            <input type="checkbox"name="Skills">C
+            <input type="checkbox"name="Skills">C++
+            <input type="checkbox"name="Skills">Python
+            <input type="checkbox"name="Skills">HTML
+            <input type="checkbox"name="Skills">Javascript<br><br>
+            <button>register</button>
+            <input type="reset">
+        </form>
+        <hr>
+        <h2>Member Details</h2>
+        <table border="1">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Department</th>
+            </tr>
+            <tr>
+                <td>1000</td>
+                <td>JEEVA</td>
+                <td>jeevakeish2005@gmail.com</td>
+                <td>CSE</td>
+            </tr>
+            <tr>
+                <td>1001</td>
+                <td>GURU</td>
+                <td>guruprasath2008@gmail.com</td>
+                <td>CSE</td>
+            </tr>
+        </table><br>
+        <center>
+            <footer>
+                <hr>
+                <p>&copy;2026 NGP Member portal.All Rights Reserved</p>
+            </footer>
+        </center>
+    </body>
+</html>
